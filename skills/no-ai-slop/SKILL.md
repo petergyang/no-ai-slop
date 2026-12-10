@@ -103,7 +103,7 @@ Word choice is the surface. AI writing also has a shape: how information is pres
 
 **Institutional voice as the credibility basis.** The draft sounds authoritative because it sounds institutional: confident, general, unattributed. Where a claim rests on tone, put the specific fact, example, or named source already in the draft in its place, or flag the claim for the user.
 
-**Reader participation.** Public-facing pieces give the reader a concrete route to respond, contribute, or act on specifics. An announcement plus a generic call to action is the AI-leaning shape. Applies where the format has room for it; skip it for private drafts and messages.
+**Reader participation.** Public-facing pieces give the reader a concrete route to respond, contribute, or act on specifics. An announcement plus a generic call to action is the AI-leaning shape. Applies where the format has room for it; skip it for private drafts and messages. Where it applies and the draft supplies no concrete response channel or intended action, flag the missing details for the user rather than inventing them.
 
 One study feature is deliberately excluded: a mechanism-explanation stage leaned AI in the corpus, and explaining the mechanism is what the concreteness principles in this skill ask for. It stays.
 

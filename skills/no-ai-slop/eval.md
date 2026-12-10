@@ -41,8 +41,8 @@ For detect requests, make sure the response names each pattern found with a quot
 3. Is the subject free of a legacy-versus-modern framing spine?
 4. Is freshness framing ("modern," "next-generation," "the future of X") cut, or replaced with the specific change and its date?
 5. Are claims anchored in specific dates or periods where the draft's material carries them, with no dates invented?
-6. Does credibility rest on specific facts, examples, or named sources rather than institutional tone?
-7. For public-facing pieces, is there a concrete route for the reader to respond, contribute, or act, where the format allows one?
+6. Does credibility rest on specific facts, examples, or named sources rather than institutional tone, or are unsupported claims flagged for the user when the draft supplies no supporting fact, example, or source?
+7. For public-facing pieces where the format allows one, is there a concrete route for the reader to respond, contribute, or act, or are the missing details flagged for the user when the draft supplies no concrete response channel or intended action?
 
 ## Final read
 
