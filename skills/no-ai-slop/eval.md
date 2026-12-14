@@ -39,7 +39,7 @@ For detect requests, make sure the response names each pattern found with a quot
 
 Run these searches on the edited draft before the final read. Any hit fails the draft until fixed or clearly quoted as an example of the pattern. Listings inside this section count as quoted examples.
 
-1. Plural first-person pronouns (we, our, us) when the source draft uses singular first person. Search case-insensitively as whole words.
+1. Plural first-person pronouns (we, our, us) when the source draft uses singular first person. Search case-insensitively as whole words. When the source draft uses plural first person, search whole-word singular forms (I, my, me, mine) and switch strays to the draft pattern.
 2. Announcement clauses: want to mark, want to be clear, to be precise, let me be clear, put it plainly, say it plainly, plainly put, stated plainly as a preface.
 3. Banned words from `SKILL.md` under Words to cut.
 
