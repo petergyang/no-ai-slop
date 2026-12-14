@@ -37,7 +37,7 @@ For detect requests, make sure the response names each pattern found with a quot
 
 ## Mechanical passes
 
-Run these searches on the edited draft before the final read. Any hit fails the draft until fixed or clearly quoted as an example of the pattern.
+Run these searches on the edited draft before the final read. Any hit fails the draft until fixed or clearly quoted as an example of the pattern. Listings inside this section count as quoted examples.
 
 1. Plural first-person pronouns (we, our, us) when the source draft uses singular first person. Search case-insensitively as whole words.
 2. Announcement clauses: want to mark, want to be clear, to be precise, let me be clear, stated plainly as a preface.
