@@ -24,6 +24,7 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 ## Editing principles
 
 - **Preserve the writer's real voice.** First notice the draft's vocabulary, cadence, bluntness, humor, uncertainty, digressions, and level of polish. Keep the traits that feel personal to the writer. Do not make every paragraph equally tidy or rewrite distinctive lines merely for consistency.
+- **Lock the pronoun pattern.** Copy the draft's first-person pattern exactly. A draft in singular first person stays singular. Never introduce plural first-person pronouns that the draft does not use, and switch any that appear to the draft's own pattern. "We found a regression in our tests" becomes "I found a regression in my tests" when the draft speaks as I.
 - **Make the minimum effective edit.** Fix AI patterns, errors, repetition, and unclear passages. Leave strong human sentences alone. A rough draft with a real voice should still sound like the same person after editing.
 - **Lead with the point when the setup adds nothing.** Cut generic throat-clearing. Keep a personal aside, story, or admission when it creates context, tension, or character.
 - **Front-load only when it improves clarity.** Put conclusions early when that helps the reader. Do not force every section and paragraph into the same point-detail-background shape.
@@ -65,6 +66,8 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Interpretive metadiscourse.** Cut lines that step outside the subject to tell the reader what to notice, how much weight to give it, or how to interpret the prose: "That last part matters more than it sounds," "The key point is," "As you can see," "This distinction matters," and redundant "In other words." If the point is clear, delete the aside. Otherwise, replace it with support or facts already in the content.
 
+**Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
+
 **Weasel attribution.** "Experts agree," "industry reports suggest," "many argue," "widely regarded as," "studies show." Name the source or cut the claim. If the user has no source, ask instead of inventing one.
 
 **Fake-strong verbs.** Prefer "is" and "has" when they are clearer. "The app serves as a centralized hub for sponsor management" becomes "The app tracks sponsors, drafts, due dates, and approvals in one place."
@@ -92,6 +95,6 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 1. Read the full draft before editing.
 2. Identify the core point and the voice traits to preserve: vocabulary, cadence, bluntness, humor, uncertainty, digressions. If you cannot identify the core point, ask the user.
 3. For a detect request, return the findings report described in Two jobs and stop.
-4. For an edit, make the minimum effective changes, then check the edited draft against `eval.md` yourself.
-5. If any check fails, fix the draft and run the checks again.
+4. For an edit, make the minimum effective changes, run the grep passes in `eval.md`, then check the edited draft against `eval.md` yourself.
+5. If any check or grep fails, fix the draft and run the checks again. Do not claim the rules were applied until every check passes.
 6. Output the full edited draft and a short **What changed** section.
