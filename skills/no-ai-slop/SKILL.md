@@ -66,7 +66,7 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Interpretive metadiscourse.** Cut lines that step outside the subject to tell the reader what to notice, how much weight to give it, or how to interpret the prose: "That last part matters more than it sounds," "The key point is," "As you can see," "This distinction matters," and redundant "In other words." If the point is clear, delete the aside. Otherwise, replace it with support or facts already in the content.
 
-**Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
+**Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope," "put it plainly." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
 
 **Weasel attribution.** "Experts agree," "industry reports suggest," "many argue," "widely regarded as," "studies show." Name the source or cut the claim. If the user has no source, ask instead of inventing one.
 
