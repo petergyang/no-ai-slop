@@ -17,6 +17,7 @@ For detect requests, make sure the response names each pattern found with a quot
 9. Does the draft use active voice with human subjects where possible?
 10. Does the edit keep useful edge and preserve structure unless the structure was hurting the piece?
 11. Are genuinely tangled sentences fixed while clear spoken cadence, fragments, and changes in pace remain intact?
+12. Does every first-person pronoun match the source draft's pattern, with no plural forms introduced when the source speaks in singular first person?
 
 ## Words to cut
 
@@ -27,12 +28,20 @@ For detect requests, make sure the response names each pattern found with a quot
 1. Are binary contrasts, negative listings, rhetorical setups, and throat-clearing openers removed?
 2. Are faux-insight setups, colon reveals, superficial analysis, fake-strong verbs, synonym cycling, dramatic fragments, and robotic rhythm fixed?
 3. Are importance puffery and weasel attribution replaced with plain facts and named sources, or flagged for the user when no source exists?
-4. Is interpretive metadiscourse removed, including authorial metacommentary, reader guidance, emphasis markers, and redundant glossing?
+4. Is interpretive metadiscourse removed, including authorial metacommentary, boundary-flagging qualifiers, reader guidance, emphasis markers, and redundant glossing?
 5. Are fake-profound kicker lines deleted instead of rewritten into better metaphors?
 6. Are summary-recap endings cut so the piece ends on a concrete point, takeaway, or next action?
 7. Is formatting slop removed: Emoji headings, decorative bold, bullets that should be prose, headers over tiny sections?
 8. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
 9. Are em dashes used sparingly: Usually none in short copy, and only 1-2 in longer drafts when they clearly help?
+
+## Mechanical passes
+
+Run these searches on the edited draft before the final read. Any hit fails the draft until fixed or clearly quoted as an example of the pattern.
+
+1. Plural first-person pronouns (we, our, us) when the source draft uses singular first person. Search case-insensitively as whole words.
+2. Announcement clauses: want to mark, want to be clear, to be precise, let me be clear, stated plainly as a preface.
+3. Banned words from `SKILL.md` under Words to cut.
 
 ## Final read
 
