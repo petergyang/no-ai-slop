@@ -37,11 +37,11 @@ For detect requests, make sure the response names each pattern found with a quot
 
 ## Mechanical passes
 
-Run these searches on the edited draft before the final read. Any hit fails the draft until fixed or clearly quoted as an example of the pattern. Listings inside this section count as quoted examples.
+Run these searches on the edited draft before the final read. Any hit fails the draft until fixed or clearly quoted as an example of the pattern. Listings inside this section count as quoted examples. Exact patterns: `\b(we|our|ours|us|ourselves|let's)\b`, `\b(I|my|me|mine|myself)\b`, and `\b(want to mark|want to be clear|to be precise|let me be clear|put it plainly|say it plainly|plainly put)\b`, case-insensitive as whole words subject to the exclusions in item 1.
 
-1. Plural first-person pronouns (we, our, us) when the source draft uses singular first person. Search case-insensitively as whole words. When the source draft uses plural first person, search whole-word singular forms (I, my, me, mine) and switch strays to the draft pattern.
-2. Announcement clauses: want to mark, want to be clear, to be precise, let me be clear, put it plainly, say it plainly, plainly put, stated plainly as a preface.
-3. Banned words from `SKILL.md` under Words to cut.
+1. Plural editorial first-person pronouns (we, our, ours, us, ourselves, let's) when the source draft uses singular first person throughout. Search case-insensitively as whole words, except search us in lowercase or sentence-initial Us, and exclude all-caps US, roman numerals, and code identifiers by eye. When the source draft uses plural first person throughout, search whole-word singular forms (I, my, me, mine, myself) and switch strays to the draft pattern, adjusting verb agreement. Mixed-pattern sources, direct quotations, and accurate team reference are exempt.
+2. First-person announcement clauses: I want to mark, I want to be clear, to be precise here, let me be clear, put it plainly, say it plainly, plainly put. Judge remaining hits in context instead of treating the search alone as a verdict.
+3. Banned outright words from `SKILL.md` under Words to cut. Often-empty adverbs and phrases kept under the SKILL.md voice exceptions pass this search.
 
 ## Final read
 
