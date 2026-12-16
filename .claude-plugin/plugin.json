@@ -1,0 +1,18 @@
+{
+  "name": "no-ai-slop",
+  "version": "1.0.6",
+  "description": "Removes 20+ patterns of AI slop from any piece of writing.",
+  "author": {
+    "name": "Peter Yang",
+    "url": "https://creatoreconomy.so"
+  },
+  "homepage": "https://creatoreconomy.so/p/use-my-no-ai-slop-skill-to-remove-20-ai-slop-patterns",
+  "repository": "https://github.com/petergyang/no-ai-slop",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "voice",
+    "AI slop"
+  ]
+}
