@@ -28,6 +28,15 @@ You can also install it with `npx`:
 npx skills add petergyang/no-ai-slop --skill no-ai-slop --global --yes
 ```
 
+Or add it as a plugin in Claude Code:
+
+```text
+/plugin marketplace add petergyang/no-ai-slop
+/plugin install no-ai-slop@no-ai-slop
+```
+
+Installed as a plugin, the command is `/no-ai-slop:no-ai-slop`.
+
 ## How to use No AI Slop
 
 ### Edit your writing
@@ -76,6 +85,7 @@ It also checks the fundamentals: Lead with the point when that helps, use active
 - [`SKILL.md`](skills/no-ai-slop/SKILL.md) contains the editing rules and workflow.
 - [`eval.md`](skills/no-ai-slop/eval.md) contains the checks the skill runs on its work.
 - [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json) contains the ChatGPT and Codex plugin metadata.
+- [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) contains the Claude Code marketplace and plugin metadata.
 - [`build_plugin.py`](scripts/build_plugin.py) builds and validates the plugin package.
 
 No AI Slop is also available as a plugin in ChatGPT.
