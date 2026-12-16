@@ -1,7 +1,5 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "no-ai-slop",
-  "displayName": "No AI Slop",
   "version": "1.0.6",
   "description": "Removes 20+ patterns of AI slop from any piece of writing.",
   "author": {
