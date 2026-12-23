@@ -77,6 +77,8 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Robotic rhythm.** Avoid repeated sentence shapes, identical paragraph structures, and stacked punchy fragments. Vary the shape only when it helps the point.
 
+**Forced rule of three.** Flag three-part lists or parallel phrases only when an item repeats another or adds no meaning. "We need a fast, speedy, and reliable import" becomes "We need a fast, reliable import." Repeated groups of three are a reason to look closer, not a reason to cut. Keep distinct facts, necessary lists, quotations, and intentional rhetorical emphasis. Do not flag, rewrite, or change the item count solely because there are three.
+
 **Rhetorical setups.** "What if I told you...", "Think about it:", "Plot twist:", and self-answered "Question? Answer." pairs. Drop them and make the point.
 
 **Fake-profound kickers.** Cut the final "deep" line when it turns the point into a cute metaphor, aphorism, or mic-drop sentence. Do not rewrite it into a better metaphor. Do not preserve the rhythm. Delete it, then end on the clearest concrete sentence already in the draft. If the ending needs more closure, add a plain takeaway or next action.
