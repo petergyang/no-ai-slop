@@ -33,6 +33,7 @@ For detect requests, make sure the response names each pattern found with a quot
 7. Is formatting slop removed: Emoji headings, decorative bold, bullets that should be prose, headers over tiny sections?
 8. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
 9. Are em dashes used sparingly: Usually none in short copy, and only 1-2 in longer drafts when they clearly help?
+10. Are forced three-part lists or parallel phrases repaired only where repetition or padding is evident, with distinct items, necessary lists, quotations, and intentional emphasis left intact?
 
 ## Final read
 
