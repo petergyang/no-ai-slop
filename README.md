@@ -46,14 +46,6 @@ The skill removes the AI slop patterns, preserves your personal voice, and lists
 
 The skill quotes every slop pattern it found without guessing whether AI wrote the text.
 
-### Generate slop for fun
-
-```text
-Draft an AI slop post about (topic)
-```
-
-Use it to generate the most cringe AI slop possible as satire.
-
 ## The slop that this skill catches
 
 No AI Slop checks for 20+ patterns, including:
